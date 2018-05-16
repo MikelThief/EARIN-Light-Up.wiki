@@ -5,7 +5,7 @@ Solving *Light Up* puzzle using Depth First Search (short: DFS) or A* based algo
 
 # Search Space Definition
 *Light Up* is a state-based puzzle. Therefore a graph consists of single vertices, each of them indicated a particular, unique and full state of the board.
-A search space is simply a **full binary tree**, where each level represents a particular field. Image below represents a full binary tree for 2x2 board. 
+A search space is simply a **full binary tree**, where each level represents a number of fields taken into consideration so far. Image below represents a full binary tree for 2x2 board. 
 
 ![Full binary tree for four 2x2 board](http://doctrina.org/images/full-complete-binary-tree.png)
 
