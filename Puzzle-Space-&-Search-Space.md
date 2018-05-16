@@ -1,5 +1,3 @@
-# Light up game
-
 ## Introduction
 ### About the game 
 
