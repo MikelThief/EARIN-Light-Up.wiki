@@ -1,4 +1,3 @@
-# A* Heuristics
 A* algorithm delivers an optimal solution when used with an [_**admissible heuristic**_](http://en.wikipedia.org/wiki/Admissible_heuristic). The A* _graph_ search algorithm, however, only makes this guarantee when it used with a **consistent** ([**monotonic**](http://en.wikipedia.org/wiki/Consistent_heuristic)) heuristic, which is a stronger condition than admissibility.
 
 ## Admissibility
